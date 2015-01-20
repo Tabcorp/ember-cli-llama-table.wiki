@@ -1,5 +1,3 @@
-# Column definition
-
 ## Fields
 
 Columns are expected to be defined with the following properties:
