@@ -16,7 +16,9 @@ Column index. Must be unique.
 
 ### `type` (_string_, default = `"text"`)
 
-Column data type. Valid column types will be defined later.
+Column data type. Can be one of the following:
+* `'text'`
+* `'number'`
 
 ### `isSortable` (_boolean_, default = `true`)
 
