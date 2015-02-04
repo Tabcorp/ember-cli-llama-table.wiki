@@ -35,3 +35,11 @@ Column is hidden from view.
 ### `isFixed` (_boolean_, default = `false`)
 
 If `true`, column's show/hide state cannot be modified.
+
+### `isResizable` (_boolean_, default = `true`)
+
+If `false`, column's width cannot be modified.
+
+### `isClickable` (_boolean_, default = `true`)
+
+If `false`, cell click events will not propagate.
