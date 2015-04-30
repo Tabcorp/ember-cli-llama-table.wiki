@@ -1,35 +1,62 @@
-## Fields
+These are the current config options (as of v0.5.1) in alphabetical order, with their default values.
 
-Llama table can be configured with any of the following optional properties:
+```js
+{
 
-### `isSortable` (_boolean_)
+	// Show headers at the bottom of the table as well as the top.
+	"dualHeaders": true,
 
-Overrides the [[column isSortable|Column-definition#issortable-boolean-default--true]] value for every column.
+	// Show this text when the table is empty and not in a loading state.
+	"emptyText": "No records to display",
 
-### `isResizable` (_boolean_)
+	// When true, triggers "rowClick" action every time a row is clicked.
+	"enableRowClick": false,
 
-Overrides the [[column isResizable|Column-definition#isresizable-boolean-default--true]] value for every column.
+	// Used as the data source for the footer row.
+	// Passed the table data as its `content`.
+	"footerController": null,
 
-### `sortAscending` (_boolean_)
+	// Enable sub-tables.
+	"hasSubcontent": false,
 
-Sorts table in ascending order if `true`. Sorts in descending order otherwise.
+	// Data loading state. Used to toggle empty message.
+	"isLoading": false,
 
-See [Ember.SortableMixin#sortAscending](http://emberjs.com/api/classes/Ember.SortableMixin.html#property_sortAscending).
+	// Global override for column resizing.
+	"isResizable": true,
 
-### `sortFunction` (_function_)
+	// Global override for column sorting.
+	"isSortable": true,
 
-Custom sorting function. Uses basic value comparison if not defined.
+	// Show this text when the table data is still loading.
+	"loadingText": "Loading...",
 
-See [Ember.SortableMixin#sortFunction](http://emberjs.com/api/classes/Ember.SortableMixin.html#property_sortFunction).
+	// Only allow this table to reach a certain height in pixels.
+	"maxHeight": null,
 
-### `sortProperties` (_string[]_)
+	// Restrict cell focus to editable cells only.
+	"onlyFocusEditable": false,
 
-Names of columns to sort by. Maps to [[column name|Column-definition#name-string]].
+	// Horizontal scroll amount. Is bound both ways.
+	"scrollLeft": 0,
 
-See [Ember.SortableMixin#sortAscending](http://emberjs.com/api/classes/Ember.SortableMixin.html#property_sortAscending).
+	// Vertical scroll amount. Like above, bound both ways.
+	"scrollTop": 0,
 
-### `types` (_object[]_)
+	// Show a footer row below all body. Is sticky.
+	"showFooter": false,
 
-An array of column type definitions. Each definition must have the following fields:
-* `name` (string) - Maps to [[column name|Column-definition#name-string]]
-* `view` (Ember.View) - View constructor to use for this cell
+	// Sort rows in ascending order. False is descending.
+	"sortAscending": true,
+
+	// Array of properties to sort on.
+	"sortProperties": null,
+
+	// Allow focus to wrap horizontally.
+	"wrapFocusHorizontal": false,
+
+	// Allow focus to wrap vertically.
+	"wrapFocusVertical": false
+
+}
+```
