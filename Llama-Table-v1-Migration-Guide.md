@@ -1,5 +1,3 @@
-# Llama Table v1 Migration Guide
-
 This guide will cover the migration of Llama Table from v0.6.0 to v1.0.0.
 
 ## 0. Things to keep in mind
