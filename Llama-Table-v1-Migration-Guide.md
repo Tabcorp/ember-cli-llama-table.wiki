@@ -12,7 +12,7 @@ Before upgrading, please be aware:
 If you have any questions, comments or concerns, you can:
 
 * [Raise a GitHub issue](https://github.com/luxbet/ember-cli-llama-table/issues)
-* [Contact @-j directly](mailto:j@skeoh.com)
+* [Contact @j- directly](mailto:j@skeoh.com)
 
 ## 1. Install v1 of Llama Table
 
